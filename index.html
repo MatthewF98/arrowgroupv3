@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BigChange × Arrow Group — Commercial Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bc-dark:#1a1f36;--bc-blue:#0066FF;--bc-blue-light:#3d8bfd;--bc-cyan:#00C2CB;--bc-green:#00C853;--bc-orange:#FF6D00;--bc-red:#FF3D57;--bc-white:#fff;--bc-gray-50:#f7f8fc;--bc-gray-100:#eef0f6;--bc-gray-200:#d8dce8;--bc-gray-400:#9298b0;--bc-gray-600:#5c6180;--bc-gray-800:#2d3250;--bc-radius:16px;--bc-shadow:0 4px 24px rgba(0,0,0,.06);--bc-shadow-lg:0 12px 48px rgba(0,0,0,.1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bc-gray-50);color:var(--bc-gray-800);line-height:1.65;-webkit-font-smoothing:antialiased}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--bc-gray-100);transition:box-shadow .3s}.nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.06)}.nav-inner{max-width:1140px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between}.nav-logo img{height:32px}.nav-links{display:flex;gap:20px}.nav-links a{font-size:13px;font-weight:600;color:var(--bc-gray-600);text-decoration:none;transition:color .2s}.nav-links a:hover{color:var(--bc-blue)}
+.hero{position:relative;min-height:520px;background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 40%,#0a2e5c 100%);display:flex;align-items:center;justify-content:center;padding:140px 32px 80px;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(0,194,203,.15) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(0,102,255,.12) 0%,transparent 50%)}.hero-grid{position:absolute;inset:0;opacity:.04;background-image:linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:60px 60px}.hero-content{position:relative;z-index:2;max-width:820px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,194,203,.12);border:1px solid rgba(0,194,203,.25);border-radius:50px;padding:6px 18px;font-size:12px;font-weight:600;color:var(--bc-cyan);letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px;animation:fadeInDown .6s ease-out}.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--bc-cyan);animation:pulse-dot 2s infinite}@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,56px);font-weight:400;color:var(--bc-white);line-height:1.15;margin-bottom:20px;animation:fadeInUp .7s ease-out .1s both}.hero h1 span{background:linear-gradient(135deg,var(--bc-cyan),var(--bc-blue-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero p{font-size:17px;color:rgba(255,255,255,.6);max-width:640px;margin:0 auto 36px;animation:fadeInUp .7s ease-out .25s both}
+.hero-stat-row{display:flex;justify-content:center;gap:48px;animation:fadeInUp .7s ease-out .4s both;flex-wrap:wrap}.hero-stat{text-align:center}.hero-stat .num{font-size:32px;font-weight:800;color:var(--bc-white)}.hero-stat .num em{font-style:normal;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero-stat .lbl{font-size:12px;font-weight:500;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeInDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.section{max-width:1140px;margin:0 auto;padding:56px 32px}.section-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:12px}.section-tag::before{content:'';width:20px;height:2px;background:linear-gradient(90deg,var(--bc-blue),var(--bc-cyan));border-radius:2px}.section h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,40px);font-weight:400;color:var(--bc-dark);line-height:1.2;margin-bottom:16px}.section .subtitle{font-size:16px;color:var(--bc-gray-600);max-width:700px;margin-bottom:48px}
+.exec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}.exec-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:28px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s}.exec-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.exec-card h3{font-size:15px;font-weight:700;color:var(--bc-dark);margin-bottom:8px}.exec-card p{font-size:13px;color:var(--bc-gray-600);line-height:1.6}
+.heard-row{background:var(--bc-white);border-radius:var(--bc-radius);padding:24px 28px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}.case-card{background:var(--bc-white);border-radius:var(--bc-radius);overflow:hidden;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}.case-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.case-body{padding:24px;flex:1}.case-body h4{font-size:16px;font-weight:700;color:var(--bc-dark);margin-bottom:6px}.case-body .case-sector{font-size:11px;font-weight:600;color:var(--bc-blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}.case-body p{font-size:13px;color:var(--bc-gray-600);line-height:1.6}
+.contact-section{background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:48px;display:flex;align-items:center;gap:40px;color:#fff}.contact-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff;flex-shrink:0}.contact-info h3{font-size:22px;font-weight:700;margin-bottom:4px}.contact-role{font-size:14px;color:var(--bc-cyan);font-weight:600;margin-bottom:12px}.contact-details{display:flex;gap:24px;flex-wrap:wrap}.contact-details a{color:rgba(255,255,255,.8);text-decoration:none}.contact-details span{font-size:13px;color:rgba(255,255,255,.6)}
+.footer{text-align:center;padding:40px 32px;font-size:12px;color:var(--bc-gray-400)}
+@media(max-width:768px){.nav-links{display:none}.hero{padding:120px 24px 60px}.hero-stat-row{gap:24px}.section{padding:40px 20px}.heard-row{grid-template-columns:1fr}.contact-section{flex-direction:column;text-align:center;padding:36px 24px}.contact-details{justify-content:center}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease-out,transform .7s ease-out}.reveal.visible{opacity:1;transform:translateY(0)}
+.ftab{padding:10px 18px;border-radius:8px;border:1px solid var(--bc-gray-200);background:var(--bc-white);font-size:13px;font-weight:600;color:var(--bc-gray-600);cursor:pointer;transition:all .2s}.ftab:hover{border-color:var(--bc-blue);color:var(--bc-blue)}.ftab.active{background:var(--bc-blue);color:#fff;border-color:var(--bc-blue)}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav"><div class="nav-inner"><div class="nav-logo"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange"/></div><div class="nav-links"><a href="#summary">Summary</a><a href="#value">Value</a><a href="#features">Features</a><a href="#lightning">Lightning AI</a><a href="#support">Support</a><a href="#cases">Case Studies</a><a href="#pricing">Pricing</a><a href="#contact">Next Steps</a></div></div></nav>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Tailored Proposal for Arrow Group</div>
+    <h1>Transforming <span>Arrow Group</span> with BigChange</h1>
+    <p>One platform for Arrow Group and ArrowFlow — sweeper workflows, EA-compliant waste transfer notes, delivery PODs, vehicle checks and Lightning AI. Everything from today's call, with your quote locked in and ready to sign.</p>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="num"><em>Paper</em></div><div class="lbl">to fully digital — one platform</div></div>
+      <div class="hero-stat"><div class="num"><em>Sage 50</em></div><div class="lbl">Two-way platinum integration</div></div>
+      <div class="hero-stat"><div class="num"><em>Lanes</em></div><div class="lbl">Group — on BigChange. You know them well</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- EXEC SUMMARY -->
+<section class="section" id="summary">
+  <div class="reveal">
+    <div class="section-tag">Executive Summary</div>
+    <h2>Built around Arrow Group's way of working</h2>
+    <p class="subtitle">Paul — you've used BigChange before and you know what it can do. What was missing then was the output being built around your specific workflows. That's what this proposal is — Arrow Group's exact processes, job types, compliance requirements and Sage integration, built into one system before you go live.</p>
+  </div>
+  <div class="exec-grid">
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📋</div>
+      <h3>Digital job cards — replace paper entirely</h3>
+      <p>Every job type built as a template — jetpack, CCTV survey, confined space, gully clean, blockage. Job number, client, date, compliance fields, gas readings, cert reference numbers — all auto-populated. Engineers complete on device, not paper.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🔗</div>
+      <h3>Group jobs — CCTV, jetpack and lining van together</h3>
+      <p>One group job folder. Multiple vehicles and engineers, each with their own tasks and worksheets, all linked under one job reference. Schedule CCTV van, jetpack and lining van as one group — one job number, one client report.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">⚠️</div>
+      <h3>Compliance — RAMs, confined space &amp; risk assessments</h3>
+      <p>Dynamic risk assessments forced before work starts — conditional branching means if confined space entry is selected, the full entry form automatically appears. Gas readings, cert reference numbers, unique training card references auto-populated from each engineer's profile. Engineers cannot proceed without completing it. All timestamped and GPS-stamped, stored permanently against the job.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🗑️</div>
+      <h3>Waste transfer notes — EA compliant, built in ✅</h3>
+      <p>BigChange has both waste transfer note and interceptor templates already built into the system, fully compliant to EA standards. If Arrow Group want to use their own templates instead, we can build those in too. Digital, signed on device or via QR code, stored permanently against the job.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">💷</div>
+      <h3>Sage 50 — two-way platinum integration</h3>
+      <p>Invoice data flows from BigChange to Sage automatically. Paid in Sage, feeds back. Linda sees a "ready to invoice" view — all jobs flagged and ready, one click to send. No more collaborative spreadsheet, no more copy-paste. Linda needs to see this before you sign — we'll demo it with her.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">⏱️</div>
+      <h3>Depot-to-depot job time — your commercial model built in</h3>
+      <p>Every job defaults to starting and ending at base — your commercial model, not just what's convenient. Travel time calculated each way. Automation adjusts job start/finish times to account for driving to and from the yard. Jobs are priced right, every time.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📸</div>
+      <h3>Annotated CCTV photos — resolved ✅</h3>
+      <p>The photo annotation solution has been confirmed and Arrow Group are happy with it. Connection references, labels and text can be applied cleanly to images — the professional CCTV survey output you need is fully achievable in BigChange.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📶</div>
+      <h3>Fully offline — works on every site</h3>
+      <p>BigChange works completely offline — worksheets, RAMs, confined space forms, photos, job history, PDF documents. Critical for drainage and survey work where signal is non-existent. Syncs automatically the moment signal returns. Nothing lost.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🚐</div>
+      <h3>Vehicle checks — forced, logged, compliant</h3>
+      <p>Vehicle checks built into the app — set to whatever frequency you need. Engineers can't start a job until the check is done. Defects reported on the device, timestamped. Full audit trail for compliance. No paper, no missed checks.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section class="section" id="value">
+  <div class="reveal">
+    <div class="section-tag">The Bigger Picture</div>
+    <h2>What this means for Arrow Group day to day</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📋</div>
+      <h3>No more paper — ever</h3>
+      <p>Job sheets, RAMs, confined space forms, waste transfer notes — all digital, completed on device, stored permanently. No scanning, no manual folders, no risk of a job sheet going missing. Everything searchable in seconds.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🗑️</div>
+      <h3>Waste transfer notes — EA compliant from day one</h3>
+      <p>Both waste transfer note and interceptor templates already in BigChange, fully EA compliant. Field users complete them on site, customer signs digitally — done, stored, no duplication. And when the EA's digital system arrives, you'll be ready.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📅</div>
+      <h3>Smarter scheduling</h3>
+      <p>Drag-and-drop. Live diary. Drive time between jobs calculated automatically. Group jobs for multi-vehicle projects. Job templates that auto-attach the right forms. What takes time now takes seconds — and the office always knows exactly what's going on.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">⭐</div>
+      <h3>Better customer experience</h3>
+      <p>ETA alerts with live tracking when the crew is on the way — like Uber. Professional job reports with annotated CCTV photos delivered automatically on completion. Major clients access everything through their own portal. The kind of service that wins repeat work and referrals.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">💷</div>
+      <h3>Invoice faster, get paid sooner</h3>
+      <p>Jobs flagged "ready to invoice" the moment they're complete. Linda sees a clean view of everything waiting. One click, invoice sent. No more month-end spreadsheet, no more invoicing jobs two weeks late. Cash flow improves from day one.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">💰</div>
+      <h3>Know what every job actually costs</h3>
+      <p>Cost per mile via live Google traffic, vehicle cost per day, labour per operative — calculated automatically. Margin per job, per vehicle, per client. You said you're now interested in the P&L insight. BigChange gives you exactly that.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">🚀</div>
+      <h3>Built to scale with Arrow Group</h3>
+      <p>One system across ArrowFlow and ArrowHaul — no more different systems only certain people know about. As the group grows, BigChange grows with it. New vehicles, new operatives, new divisions — all on the same platform, same processes, same visibility.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div style="font-size:20px;margin-bottom:12px;">📈</div>
+      <h3>A platform that grows with you</h3>
+      <p>Start with the basics — digital job allocation and compliance. Then go deeper into profitability, customer reporting, AI briefings, automated invoicing. You said you're excited to see how far you can push it. So are we.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="reveal">
+    <div class="section-tag">What We Covered</div>
+    <h2>Features demonstrated — click to explore</h2>
+  </div>
+  <div class="reveal">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;">
+      <button class="ftab active" onclick="showTab('tab-crm',this)">🏢 CRM</button>
+      <button class="ftab" onclick="showTab('tab-scheduling',this)">📅 Scheduling</button>
+      <button class="ftab" onclick="showTab('tab-app',this)">📱 Engineer App</button>
+      <button class="ftab" onclick="showTab('tab-compliance',this)">🛡️ Compliance</button>
+      <button class="ftab" onclick="showTab('tab-finance',this)">💷 Finance & Sage</button>
+      <button class="ftab" onclick="showTab('tab-reporting',this)">📊 Reporting</button>
+    </div>
+
+    <div id="tab-crm" class="tab-panel" style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">CRM — customers, sites and full job history</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Customer created from postcode lookup — Google Platinum partnership pulls through address automatically</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Parent/child structure — head office as parent, individual sites as children with their own billing and job history</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Full job history per site — every visit, every photo, every report, every compliance document</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Site notes — access instructions, H&S flags, confined space warnings — shown to engineers on arrival</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Job flags — "ready to invoice", "awaiting waste transfer" — Linda's view shows only what's ready</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Client portal — major clients log in and see job cards, compliance docs, photos without you sending anything</span></div>
+      </div>
+    </div>
+
+    <div id="tab-scheduling" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Scheduling — drag, drop, group jobs</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Drag-and-drop — grab a job, move it to a different day or engineer. One action. Updates everywhere instantly</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Group jobs — CCTV van, jetpack and lining van all on the same job folder. Different worksheets, one job reference</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Depot-to-depot default — all jobs start and finish from base by default. Automation adjusts times commercially</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Job templates — select an ArrowFlow jetpack job and all the right worksheets, RAMs and waste transfer notes auto-attach</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Drive time chevrons — system warns if a vehicle won't make the next job on time given live traffic</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Multi-day jobs — for larger CCTV surveys or projects that span more than one day</span></div>
+      </div>
+    </div>
+
+    <div id="tab-app" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Engineer App — built for field teams</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">iOS or Android on their own devices, or BigChange-supplied Samsung Tab 5 or Zebra device — fully locked down</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Vehicle cradle installed free — in every van, so the device is always charged and mounted</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Photos — annotated using device camera before uploading. Text, labels, connection references on the image</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Customer signature on device or QR code — customer signs on their own phone</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Remote access — if engineers need help on site, BigChange support logs in remotely to see exactly what they're seeing</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Fully offline — worksheets, RAMs, confined space forms, photos and job history all available with zero signal. Syncs automatically when signal returns</span></div>
+      </div>
+    </div>
+
+    <div id="tab-compliance" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Compliance — confined space, RAMs, waste transfer</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Confined space entry form built into the job — gas readings, cert reference numbers, unique training card reference auto-populated from engineer profile</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">RAMs forced before work starts — engineers cannot proceed without completing it. Conditional branching — if confined space entry is selected, the full entry form appears</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Point of works risk assessment — template auto-attaches to the right job types</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Waste transfer notes and interceptor — both already built into BigChange, fully EA compliant. Arrow Group's own templates can also be built in if preferred</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Future digital waste tracking — EA API integration when the government system is ready. Built to connect when it is</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Everything timestamped and GPS-stamped — permanent audit trail. Every job, every form, every signature stored</span></div>
+      </div>
+    </div>
+
+    <div id="tab-finance" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Finance & Sage 50 — replace the spreadsheet</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Two-way Sage 50 platinum integration — invoice data pushes from BigChange to Sage. Paid in Sage, feeds back. Nominal codes, job references all sync</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">"Ready to invoice" job flag — Linda's view shows only jobs that are complete and ready. She checks, hits send — no spreadsheet, no copy-paste</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Cash flow improvement — invoice the moment the job is done, not two weeks later at the weekend. 30-day terms start from when the job is done, not when you got round to invoicing it</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Linda demo available — we'll show her exactly what the Sage integration looks like and how it changes her workflow before you commit</span></div>
+      </div>
+    </div>
+
+    <div id="tab-reporting" class="tab-panel" style="display:none;background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);">
+      <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:16px;">Reporting & Profitability</h3>
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Management dashboard — jobs completed, jobs in progress, revenue, capacity — live</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">True job profitability — vehicle cost per day, labour per engineer, cost per mile via live Google traffic — all calculated automatically</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">AI Scheduling Assist — who's closest, who's cheapest to send, who completes this job type fastest</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">JustAsk — type a question about your data in plain English, get an instant answer. No reports, no waiting</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">Busy and quiet period tracking — revenue and volume by month, week, job type</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;">✓</span><span style="font-size:13px;color:var(--bc-gray-800);">You said "I'm interested in the more insightful stuff about profit and loss" — this is exactly that, built in</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTNING -->
+<section class="section" id="lightning">
+  <div class="reveal">
+    <div class="section-tag">Just Launched</div>
+    <h2>BigChange Lightning — AI agents, built in</h2>
+    <p class="subtitle">We mentioned Lightning on the last call. It launched this week. Included in your licence at no extra cost — and Paul, this is the "how far can we push it" part you said you were excited about.</p>
+  </div>
+  <div style="background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:40px;position:relative;overflow:hidden;" class="reveal">
+    <div style="position:absolute;top:-40%;right:-10%;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(0,194,203,.08) 0%,transparent 70%);"></div>
+    <div style="position:relative;z-index:2;">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:24px;">
+        <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,rgba(0,194,203,.15),rgba(0,102,255,.15));border:3px solid var(--bc-cyan);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">⚡</div>
+        <div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-cyan);margin-bottom:4px;">BigChange Lightning · launched this week</div>
+          <div style="font-family:'DM Serif Display',serif;font-size:24px;color:#fff;">The headcount the maths never supported. Until now.</div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;">
+        <div style="background:rgba(255,255,255,.06);border-radius:10px;padding:18px;">
+          <div style="font-size:18px;margin-bottom:8px;">💬</div>
+          <div style="font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;">JustAsk</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.5);">Ask your data anything in plain English. Which vehicle is most profitable? How many confined space jobs this month? Instant answer.</div>
+        </div>
+        <div style="background:rgba(255,255,255,.06);border-radius:10px;padding:18px;">
+          <div style="font-size:18px;margin-bottom:8px;">🔧</div>
+          <div style="font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;">JobReady</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.5);">Before every job, AI reviews site history and previous visits — then briefs the engineer. First-time fix rates up, surprises down.</div>
+        </div>
+        <div style="background:rgba(255,255,255,.06);border-radius:10px;padding:18px;">
+          <div style="font-size:18px;margin-bottom:8px;">📋</div>
+          <div style="font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;">JobScribe</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.5);">AI improves and documents job write-ups automatically. Your engineers speak, AI writes — the professional output you said you wanted.</div>
+        </div>
+        <div style="background:rgba(255,255,255,.06);border-radius:10px;padding:18px;">
+          <div style="font-size:18px;margin-bottom:8px;">🎓</div>
+          <div style="font-size:13px;font-weight:700;color:#fff;margin-bottom:4px;">FieldReady</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.5);">Trains new engineers on your specific workflows and processes. Faster onboarding, less time from you.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:16px;background:rgba(0,102,255,.04);border-left:4px solid var(--bc-blue);border-radius:8px;padding:14px 20px;" class="reveal">
+    <div style="font-size:13px;color:var(--bc-gray-800);line-height:1.6;"><strong>List price is now £99.94/user including Lightning.</strong> Both your quotes include Lightning at no extra cost. <a href="https://www.bigchange.com/lightning" target="_blank" style="color:var(--bc-blue);font-weight:600;">See Lightning at bigchange.com →</a></div>
+  </div>
+</section>
+
+<!-- IMPLEMENTATION & SUPPORT -->
+<section class="section" id="support">
+  <div class="reveal">
+    <div class="section-tag">You're Not on Your Own</div>
+    <h2>Implementation, account management and 24/7 support — included</h2>
+    <p class="subtitle">Paul — the platform is only as good as the rollout and the support behind it. Here's exactly what Arrow Group gets from day one.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;" class="reveal">
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden;display:flex;flex-direction:column;">
+      <div style="padding:20px 24px 0;">
+        <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px;">🚀</div>
+        <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:10px;">Premier Implementation</h3>
+      </div>
+      <div style="padding:0 24px 24px;flex:1;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Dedicated Implementation Manager assigned from day one — one person who knows Arrow Group inside out</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">24 hours of 1-to-1 training sessions — back office, drivers, management — each trained for their specific role</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">We've already built your confined space, CCTV and sweeper worksheets in the demo — those carry straight across</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Go-live support on site during the first week — we don't hand you a manual and disappear</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Data migration — existing customer and site records moved across before go-live</span></div>
+      </div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden;display:flex;flex-direction:column;">
+      <div style="padding:20px 24px 0;">
+        <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px;">🤝</div>
+        <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:10px;">Dedicated Account Manager</h3>
+      </div>
+      <div style="padding:0 24px 24px;flex:1;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Named Customer Success Manager — one point of contact who knows your workflows, your team and your goals</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Quarterly business reviews — reviewing what's working, what's not, and where there's more value to unlock</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Proactive product roadmap briefings — you hear about upcoming features before they launch, not after</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Access to BigChange Academy — online learning portal, video guides, role-based training paths for new starters</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Ideas portal — Paul, you raised some great product ideas today. Every idea submitted goes directly to the product team</span></div>
+      </div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden;display:flex;flex-direction:column;">
+      <div style="padding:20px 24px 0;">
+        <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px;">🛡️</div>
+        <h3 style="font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:10px;">24/7 UK-Based Support</h3>
+      </div>
+      <div style="padding:0 24px 24px;flex:1;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Leeds-based support team — 24 hours a day, 365 days a year. 0113 number, someone always answers</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Not a chatbot, not a ticket queue — a person who knows the system picks up the phone</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Remote login support — if a driver is stuck on site, support logs into the tablet and guides them through live</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">In-app chat — raise queries without leaving BigChange. Tracked, timestamped and followed up</span></div>
+        <div style="display:flex;align-items:start;gap:10px;"><span style="color:var(--bc-green);font-weight:700;flex-shrink:0;">✓</span><span style="font-size:13px;color:var(--bc-gray-600);">Roger's already involved — as your pre-sales engineer, Roger Quinn stays close to the account through go-live and beyond</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="section" id="cases">
+  <div class="reveal">
+    <div class="section-tag">You Know These Companies</div>
+    <h2>Drainage &amp; water industry on BigChange</h2>
+    <p class="subtitle">Paul — you've worked with Lanes Group and you know how BigChange operated there. Here's what they and others like them have done with the platform.</p>
+  </div>
+  <div class="case-grid">
+
+    <a href="https://www.bigchange.com/success-stories/lanes-group-plc" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66fffb029cf97c77b995fee2_66ba1e7098fc500643c5daac_1200pix_bigchange_lanes_04043.jpeg" alt="Lanes Group" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Water &amp; Wastewater · Drainage · UK's Largest</div>
+        <h4>Lanes Group — you worked there. You know what it can do.</h4>
+        <p>UK's largest water and wastewater services provider. 1,000+ BigChange users, 500+ jobs per day. Yorkshire Water, Southern Water, Thames Water. Paul — you used BigChange through Lanes. Arrow Group can get everything Lanes had, built around your own workflows and output standards, not theirs.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=TGIVqGBwOvU" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;position:relative;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67d801ecbcfd1abd51dfd3d0_Sapphire.webp" alt="Sapphire Utilities" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;"><div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:16px solid var(--bc-dark);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div>
+        <div style="position:absolute;top:10px;right:10px;background:rgba(255,0,0,.9);color:#fff;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:700;">▶ Watch</div>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Water Utility Services · Severn Trent · Thames Water</div>
+        <h4>Sapphire Utilities — 100% productivity rise on water contracts</h4>
+        <p>Named Utility Company of the Year. Deployed BigChange on Severn Trent Water's network operations contract. <strong>100% productivity rise, real-time job tracking, right-first-time approach.</strong> Now part of Lanes Group. Watch to hear it from their team.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Watch their story →</div>
+      </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=cTDs1OQk2kU" target="_blank" rel="noreferrer" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;position:relative;">
+        <img src="https://img.youtube.com/vi/cTDs1OQk2kU/maxresdefault.jpg" alt="Sunbelt Rentals" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;"><div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:16px solid var(--bc-dark);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div>
+        <div style="position:absolute;top:10px;right:10px;background:rgba(255,0,0,.9);color:#fff;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:700;">▶ Watch</div>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">UK's Largest Rental Equipment Co · 161 Depots · FTSE100</div>
+        <h4>Sunbelt Rentals — 30% more jobs per day, 161 depots</h4>
+        <p>UK's largest rental equipment company, part of FTSE100 Ashtead Group. Rolled out BigChange across 161 depots — <strong>30% increase in deliveries and collections per day.</strong> Mandatory photo capture, POD workflows and GPS-stamped job completion — exactly what Paul discussed on today's call for the ArrowFlow side.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Watch their story →</div>
+      </div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=_KVrfmQ8EDE" target="_blank" rel="noreferrer" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;position:relative;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66fffeeed1b7dbeb0ea55122_65aec0a2fa251990c44015bd_655334195fe2fdddde4dfab5_BigChange_HTF_35423_1200pix.webp" alt="HTF Transport" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;"><div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:16px solid var(--bc-dark);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div>
+        <div style="position:absolute;top:10px;right:10px;background:rgba(255,0,0,.9);color:#fff;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:700;">▶ Watch</div>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Transport &amp; Logistics · Fleet Management · Family Business</div>
+        <h4>HTF Transport — 30% turnover increase, easy for drivers</h4>
+        <p>Family-run transport company. <strong>30% increase in turnover, 40% reduction in empty running.</strong> Director Lance Bromley says drivers took to the BigChange app immediately — "BigChange gives us 24/7 visibility so we can make reactive decisions and long-term ones." Hear it directly from the team.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Watch their story →</div>
+      </div>
+    </a>
+
+    <a href="https://www.bigchange.com/success-stories/london-drainage-facilities-boosts-business-growth-with-bigchange-mobile-tech" target="_blank" rel="noreferrer" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/66696b3441845fb58383993a_659d6beaad705732e7d561d7_BigChange_London_Drainage_Facilities-1024x766.avif" alt="London Drainage Facilities" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Drainage · South East England · 40 Vehicles · 7 Years</div>
+        <h4>London Drainage Facilities — 7 years on BigChange</h4>
+        <p>London's leading drainage provider — planned, emergency and drain repair services across South East England. <strong>15% annual growth and 86% increase in repeat customers</strong> since implementing BigChange. 7 years on the platform and still growing. The exact same sector as Arrow Group.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+    <a href="https://www.bigchange.com/success-stories/bigchange-boosts-sapphires-productivity-by-100-on-multi-million-pound-water-contract" target="_blank" rel="noreferrer" class="case-card reveal" style="text-decoration:none;color:inherit;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67d801ecbcfd1abd51dfd3d0_Sapphire.webp" alt="Sapphire Utilities" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Utility &amp; Water Services · Severn Trent · Award-Winning</div>
+        <h4>Sapphire Utilities — 100% productivity rise on Severn Trent contract</h4>
+        <p>Named Utility Company of the Year. Deployed BigChange on their Severn Trent Water Network contract covering 4 million homes. <strong>100% rise in productivity, right-first-time approach, zero paper.</strong> Now part of Lanes Group — BigChange rolled across the entire operation.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="reveal">
+    <div class="section-tag">Your Quote</div>
+    <h2>Discount locked in — best offer on the table</h2>
+    <p class="subtitle">Paul — as discussed, here is your formal quote with tablets included. I've twisted an arm internally to make this work commercially for Arrow Group.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px;" class="reveal">
+
+    <!-- Discount story -->
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden;">
+      <div style="padding:16px 24px;background:linear-gradient(135deg,var(--bc-blue),#0050cc);">
+        <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7);">Discount Story</div>
+        <div style="font-size:14px;font-weight:600;color:#fff;margin-top:2px;">What we've pulled in for Arrow Group</div>
+      </div>
+      <div style="padding:18px 24px;display:flex;flex-direction:column;gap:14px;">
+        <div style="display:flex;align-items:start;gap:12px;">
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(0,200,83,.12);color:var(--bc-green);font-weight:700;font-size:14px;flex-shrink:0;">✓</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:var(--bc-dark);">Field users + tablets — £45.94 off per user</div>
+            <div style="font-size:12px;color:var(--bc-gray-600);margin-top:2px;">List price £124.94/user (licence + tablet). Your rate is £79/user — Samsung Tab 5 or Zebra, cradle installed in every van free.</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:start;gap:12px;">
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(0,200,83,.12);color:var(--bc-green);font-weight:700;font-size:14px;flex-shrink:0;">✓</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:var(--bc-dark);">Back office licences — £40.94 off per licence</div>
+            <div style="font-size:12px;color:var(--bc-gray-600);margin-top:2px;">List price £99.94/user. Your rate is £59/user — full scheduling, CRM and reporting access.</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:start;gap:12px;">
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(0,200,83,.12);color:var(--bc-green);font-weight:700;font-size:14px;flex-shrink:0;">✓</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:var(--bc-dark);">Xero / Sage 50 integration — FREE</div>
+            <div style="font-size:12px;color:var(--bc-gray-600);margin-top:2px;">Usually £125/month. Two-way integration included at no extra cost.</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:start;gap:12px;">
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(0,200,83,.12);color:var(--bc-green);font-weight:700;font-size:14px;flex-shrink:0;">✓</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:var(--bc-dark);">Vehicle tracking + installation — FREE</div>
+            <div style="font-size:12px;color:var(--bc-gray-600);margin-top:2px;">Hardwired tracking units fitted in every van — no extra cost.</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:start;gap:12px;">
+          <span style="display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:rgba(0,200,83,.12);color:var(--bc-green);font-weight:700;font-size:14px;flex-shrink:0;">✓</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:var(--bc-dark);">Upfront costs — £0</div>
+            <div style="font-size:12px;color:var(--bc-gray-600);margin-top:2px;">No setup fees, no hardware costs. Pure monthly subscription.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quote card -->
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);border:2px solid var(--bc-blue);box-shadow:var(--bc-shadow-lg);overflow:hidden;">
+      <div style="padding:16px 24px;background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-cyan);">Arrow Group · June 2026</div>
+          <div style="font-size:13px;font-weight:600;color:#fff;margin-top:2px;">With tablets — full package</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:10px;color:rgba(255,255,255,.5);">Expires</div>
+          <div style="font-size:12px;font-weight:700;color:var(--bc-cyan);">30 June 2026</div>
+        </div>
+      </div>
+
+      <div style="padding:14px 24px;border-bottom:1px solid var(--bc-gray-100);display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--bc-dark);">20 × Field users + tablets</div>
+          <div style="font-size:11px;color:var(--bc-gray-400);margin-top:2px;">Samsung Tab 5 or Zebra, locked down, cradle in van</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:10px;color:var(--bc-gray-400);text-decoration:line-through;">£124.94</div>
+          <div style="font-size:13px;font-weight:700;color:var(--bc-blue);">£79/user</div>
+        </div>
+      </div>
+      <div style="padding:14px 24px;border-bottom:1px solid var(--bc-gray-100);display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--bc-dark);">5 × Back office users</div>
+          <div style="font-size:11px;color:var(--bc-gray-400);margin-top:2px;">Scheduling, CRM, reporting</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:10px;color:var(--bc-gray-400);text-decoration:line-through;">£99.94</div>
+          <div style="font-size:13px;font-weight:700;color:var(--bc-blue);">£59/user</div>
+        </div>
+      </div>
+      <div style="padding:14px 24px;border-bottom:1px solid var(--bc-gray-100);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:13px;font-weight:600;color:var(--bc-dark);">Premier support</div>
+        <div style="font-size:13px;font-weight:700;color:var(--bc-blue);">£133/month</div>
+      </div>
+      <div style="padding:10px 24px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12px;color:var(--bc-gray-600);">Sage 50 integration — usually £125/month</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">FREE</span>
+      </div>
+      <div style="padding:10px 24px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12px;color:var(--bc-gray-600);">Vehicle tracking + installation</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">FREE</span>
+      </div>
+      <div style="padding:10px 24px;background:rgba(0,200,83,.03);border-bottom:1px solid rgba(0,200,83,.1);display:flex;justify-content:space-between;align-items:center;">
+        <div style="font-size:12px;color:var(--bc-gray-600);">Upfront costs</div>
+        <span style="background:rgba(0,200,83,.1);color:var(--bc-green);font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;">£0</span>
+      </div>
+
+      <div style="padding:20px 24px;text-align:center;background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);">
+        <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;">Monthly total (exc. VAT)</div>
+        <div><span style="font-family:'DM Serif Display',serif;font-size:48px;color:#fff;line-height:1;">£2,008</span></div>
+        <div style="font-size:12px;color:rgba(255,255,255,.5);margin-top:6px;">Saving £2,110/month vs list · £25,320/year</div>
+      </div>
+      <div style="padding:16px 24px;">
+        <a href="https://landing.bigchange.com/f77ydsBQ4U" target="_blank" rel="noreferrer" style="display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--bc-blue),#0050cc);color:#fff;text-decoration:none;padding:14px 24px;border-radius:10px;font-size:14px;font-weight:700;box-shadow:0 4px 16px rgba(0,102,255,.25);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          View &amp; Sign Your Quote
+        </a>
+        <div style="margin-top:10px;text-align:center;font-size:12px;color:var(--bc-gray-400);">Quote expires 30 June 2026.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEXT STEPS -->
+<section class="section" id="contact">
+  <div class="reveal">
+    <div class="section-tag">Next Steps</div>
+    <h2>One step left — sign off and get started</h2>
+    <p class="subtitle">Paul — you said it on the call today: "We're happy. I don't see any massive resistance." The tablets are the right call, the system works for both Arrow Group and ArrowFlow. Let's get this to Owen and get it signed off.</p>
+  </div>
+
+  <div style="max-width:720px;margin-bottom:40px;" class="reveal">
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:40px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);position:relative;overflow:hidden;">
+      <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--bc-blue),var(--bc-cyan));border-radius:4px 0 0 4px;"></div>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;"><div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;">→</div><span style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-blue);">Next Step</span></div>
+      <h3 style="font-size:18px;font-weight:700;color:var(--bc-dark);margin-bottom:8px;">Get it to Owen — sign off by end of June, start July</h3>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;">Quote is live below. If you can get the rubber stamp from Owen this month, we can have you ready to start in July — implementation team is already being briefed. Any questions before you go to him, just give me a call.</p>
+    </div>
+  </div>
+
+  <div class="contact-section reveal">
+    <div class="contact-avatar">MF</div>
+    <div class="contact-info">
+      <h3>Matthew Fryer</h3>
+      <div class="contact-role">Account Executive — BigChange</div>
+      <div class="contact-details">
+        <span>📧 <a href="mailto:matthew.fryer@bigchange.com">matthew.fryer@bigchange.com</a></span>
+        <span>📞 <a href="tel:+447951081056">07951 081 056</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange" style="height:24px;opacity:.4;margin-bottom:12px;"/><br>This proposal was prepared exclusively for Arrow Group. Confidential.</div>
+
+<script>
+function showTab(id,btn){document.querySelectorAll('.tab-panel').forEach(p=>p.style.display='none');document.getElementById(id).style.display='block';document.querySelectorAll('.ftab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');}
+const observer=new IntersectionObserver(e=>{e.forEach((e,i)=>{e.isIntersecting&&(setTimeout(()=>e.target.classList.add('visible'),i*80),observer.unobserve(e.target))})},{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>20)});
+</script>
+</body>
+</html>
